@@ -51,13 +51,6 @@
 | [Menna-Web](https://github.com/AliAhmedKhalil-cs/Menna-Web) | Portfolio website for Mennation Design Studio with an admin page and contact form | HTML, CSS, JavaScript |
 | [Wind-Architecture](https://github.com/AliAhmedKhalil-cs/Wind-Architecture) | SUT Smart Campus AI prototype with data visualization | Python, Streamlit |
 
-## 📊 GitHub activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AliAhmedKhalil-cs&show_icons=true&theme=tokyonight&hide_border=true" alt="Ali Ahmed Khalil GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliAhmedKhalil-cs&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</div>
-
 ## 🤝 Connect with me
 
 - LinkedIn: https://www.linkedin.com/in/ali-ahmed00
